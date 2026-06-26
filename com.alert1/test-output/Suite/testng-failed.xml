@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="AlertTest(failed)">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="url" value="https://example.com"/>
+    <classes>
+      <class name="tests.AlertTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testAlertHandlingUsingExcel"/>
+        </methods>
+      </class> <!-- tests.AlertTest -->
+    </classes>
+  </test> <!-- AlertTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

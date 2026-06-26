@@ -1,0 +1,15 @@
+<suite name="Suite">
+
+    <test name="AlertTest">
+
+        <!-- ✅ Add parameters here -->
+        <parameter name="browser" value="chrome"/>
+        <parameter name="url" value="https://mail.rediff.com/cgi-bin/login.cgi"/>
+
+        <classes>
+            <class name="tests.AlertTest"/>
+        </classes>
+
+    </test>
+
+</suite>
